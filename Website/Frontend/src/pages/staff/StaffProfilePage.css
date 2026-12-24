@@ -1,0 +1,239 @@
+
+.staff-profile-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(25, 13, 8, 0.91), rgba(25, 13, 8, 0.94)),
+    url("../../assets/images/coffee-background.webp") center / cover fixed;
+  color: #f7ead8;
+}
+
+.staff-profile-header {
+  min-height: 82px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(214, 164, 94, 0.16);
+}
+
+.staff-profile-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f7ead8;
+  text-decoration: none;
+}
+
+.staff-profile-brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(214, 164, 94, 0.4);
+  border-radius: 50%;
+  color: #d6a45e;
+}
+
+.staff-profile-brand strong,
+.staff-profile-brand small {
+  display: block;
+}
+
+.staff-profile-brand strong {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.staff-profile-brand small {
+  margin-top: 5px;
+  color: #b99b7d;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.staff-profile-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d6b58f;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.2s;
+}
+
+.staff-profile-back:hover {
+  color: #e4b66e;
+}
+
+.staff-profile-container {
+  width: min(100% - 32px, 620px);
+  margin: 65px auto 0;
+}
+
+.staff-profile-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.staff-profile-heading > span {
+  color: #d6a45e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.staff-profile-heading h1 {
+  margin: 12px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 43px);
+  font-weight: 500;
+}
+
+.staff-profile-heading h1 em {
+  color: #d6a45e;
+}
+
+.staff-profile-heading p {
+  color: #bca58f;
+  font-size: 13px;
+}
+
+.staff-profile-card {
+  padding: 38px;
+  border: 1px solid rgba(214, 164, 94, 0.2);
+  border-radius: 9px;
+  background: rgba(54, 32, 21, 0.84);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.staff-profile-avatar {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  border: 1px solid rgba(214, 164, 94, 0.5);
+  border-radius: 50%;
+  background: rgba(214, 164, 94, 0.12);
+  color: #d6a45e;
+}
+
+.staff-profile-card h2 {
+  margin: 0 0 10px;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.staff-profile-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #d6a45e;
+  font-size: 11px;
+}
+
+.staff-profile-divider {
+  height: 1px;
+  margin: 28px 0;
+  background: rgba(214, 164, 94, 0.18);
+}
+
+.staff-profile-details {
+  display: grid;
+  gap: 23px;
+  text-align: left;
+}
+
+.staff-profile-detail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.staff-profile-detail-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 6px;
+  background: rgba(214, 164, 94, 0.1);
+  color: #d6a45e;
+}
+
+.staff-profile-detail small,
+.staff-profile-detail strong {
+  display: block;
+}
+
+.staff-profile-detail small {
+  margin-bottom: 6px;
+  color: #b99b7d;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.staff-profile-detail strong {
+  color: #f7ead8;
+  font-size: 13px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.staff-profile-detail .staff-profile-active {
+  color: #91d2a2;
+}
+
+.staff-profile-logout {
+  width: 100%;
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+  border: 1px solid rgba(215, 132, 105, 0.45);
+  border-radius: 5px;
+  background: rgba(150, 57, 39, 0.14);
+  color: #e7a28f;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.staff-profile-logout:hover {
+  background: #8f3829;
+  color: #fff4eb;
+}
+
+.staff-profile-footer {
+  padding: 30px 0;
+  color: #987b61;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .staff-profile-header {
+    padding: 0 18px;
+  }
+
+  .staff-profile-container {
+    margin-top: 42px;
+  }
+
+  .staff-profile-card {
+    padding: 29px 21px;
+  }
+
+  .staff-profile-heading p {
+    line-height: 1.6;
+  }
+}

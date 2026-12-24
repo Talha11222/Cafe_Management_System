@@ -1,0 +1,472 @@
+
+/* =========================================
+   OUR STORY — CAFE HOUSE
+========================================= */
+
+.our-story {
+  --story-espresso: #35180d;
+  --story-dark: #24120d;
+  --story-brown: #593523;
+  --story-gold: #c49a5a;
+  --story-cream: #f5eadb;
+  --story-muted: #806d5c;
+
+  position: relative;
+  overflow: hidden;
+  padding: 125px 8% 90px;
+  color: var(--story-espresso);
+  background:
+    radial-gradient(
+      ellipse at 12% 20%,
+      rgba(196, 154, 90, 0.12),
+      transparent 38%
+    ),
+    linear-gradient(135deg, #f8efe3 0%, #f1e3d1 100%);
+}
+
+.our-story::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 38%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(196, 154, 90, 0.08),
+    transparent 75%
+  );
+}
+
+.story-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 0.92fr;
+  align-items: center;
+  gap: 10%;
+}
+
+/* =========================================
+   IMAGE AREA
+========================================= */
+
+.story-image-wrap {
+  position: relative;
+  min-width: 0;
+  height: 600px;
+  padding: 0 18px 18px 0;
+}
+
+.story-image-frame {
+  position: absolute;
+  top: -17px;
+  left: -17px;
+  width: calc(100% - 18px);
+  height: calc(100% - 18px);
+  border: 1px solid rgba(89, 53, 35, 0.35);
+  pointer-events: none;
+}
+
+.story-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 48% 48% 3px 3px;
+  background: #68472f;
+  box-shadow: 0 25px 65px rgba(53, 24, 13, 0.16);
+}
+
+.story-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(0.82) contrast(1.04);
+  transition:
+    transform 1s cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 0.8s ease;
+}
+
+.story-image-wrap:hover .story-image img {
+  transform: scale(1.055);
+  filter: saturate(1) contrast(1.04);
+}
+
+.story-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 50%,
+    rgba(25, 13, 8, 0.72) 100%
+  );
+  pointer-events: none;
+}
+
+.story-image-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 27px;
+  left: 25px;
+  right: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #fff6e9;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.story-image-stamp {
+  position: absolute;
+  z-index: 3;
+  right: -30px;
+  top: 78px;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: var(--story-gold);
+  color: var(--story-espresso);
+  border: 6px solid var(--story-cream);
+  outline: 1px solid rgba(196, 154, 90, 0.5);
+  transform: rotate(10deg);
+  box-shadow: 0 10px 30px rgba(53, 24, 13, 0.13);
+}
+
+.story-image-stamp span {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.story-image-stamp small {
+  margin-top: 7px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.story-image-index {
+  position: absolute;
+  z-index: 2;
+  bottom: -2px;
+  right: 5px;
+  color: #8e7053;
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   TEXT CONTENT
+========================================= */
+
+.story-content {
+  max-width: 530px;
+  padding: 15px 0;
+}
+
+.story-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 27px;
+  color: #9b7047;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.story-eyebrow span {
+  width: 35px;
+  height: 1px;
+  background: var(--story-gold);
+}
+
+.story-content h2 {
+  margin: 0;
+  color: var(--story-espresso);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 5.2vw, 72px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.story-content h2 em {
+  color: #a8794d;
+  font-weight: 400;
+}
+
+.story-lead {
+  max-width: 480px;
+  margin: 27px 0 14px;
+  color: var(--story-brown);
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.story-description {
+  max-width: 480px;
+  margin: 0;
+  color: var(--story-muted);
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+/* =========================================
+   BRAND VALUES
+========================================= */
+
+.story-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 34px;
+  padding: 23px 0;
+  border-top: 1px solid rgba(89, 53, 35, 0.17);
+  border-bottom: 1px solid rgba(89, 53, 35, 0.17);
+}
+
+.story-value {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.story-value strong {
+  color: #bd9564;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.story-value span {
+  color: var(--story-brown);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.story-link {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+  color: var(--story-espresso);
+  text-decoration: none;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.story-link-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(89, 53, 35, 0.38);
+  border-radius: 50%;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.story-link:hover .story-link-icon {
+  background: var(--story-espresso);
+  color: #fff1de;
+  border-color: var(--story-espresso);
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   BOTTOM BRAND NOTE
+========================================= */
+
+.story-bottom-note {
+  position: relative;
+  z-index: 1;
+  max-width: 1320px;
+  margin: 85px auto 0;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(89, 53, 35, 0.16);
+  color: #9b8067;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .our-story {
+    padding: 105px 7% 75px;
+  }
+
+  .story-inner {
+    gap: 7%;
+  }
+
+  .story-image-wrap {
+    height: 510px;
+  }
+
+  .story-content h2 {
+    font-size: 54px;
+  }
+
+  .story-values {
+    gap: 10px;
+  }
+
+  .story-value span {
+    font-size: 8px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+  .our-story {
+    padding: 85px 7% 65px;
+  }
+
+  .story-inner {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .story-image-wrap {
+    width: 88%;
+    height: 480px;
+    margin: 0 auto;
+  }
+
+  .story-content {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .story-content h2 {
+    font-size: clamp(48px, 9vw, 65px);
+  }
+
+  .story-bottom-note {
+    margin-top: 65px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .our-story {
+    padding: 70px 7% 55px;
+  }
+
+  .story-inner {
+    gap: 48px;
+  }
+
+  .story-image-wrap {
+    width: 89%;
+    height: 390px;
+  }
+
+  .story-image-frame {
+    top: -11px;
+    left: -11px;
+  }
+
+  .story-image-stamp {
+    width: 88px;
+    height: 88px;
+    right: -27px;
+    top: 55px;
+    border-width: 5px;
+  }
+
+  .story-image-stamp span {
+    font-size: 24px;
+  }
+
+  .story-image-stamp small {
+    font-size: 7px;
+  }
+
+  .story-image-label {
+    left: 14px;
+    right: 14px;
+    bottom: 17px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .story-content h2 {
+    font-size: 46px;
+    letter-spacing: -1.5px;
+  }
+
+  .story-lead {
+    font-size: 15px;
+  }
+
+  .story-description {
+    font-size: 11px;
+  }
+
+  .story-values {
+    gap: 10px;
+  }
+
+  .story-value strong {
+    font-size: 22px;
+  }
+
+  .story-value span {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+
+  .story-bottom-note {
+    margin-top: 50px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-image img,
+  .story-link-icon {
+    transition: none;
+  }
+}

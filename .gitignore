@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node.js / Frontend
+node_modules/
+dist/
+
+# Python / Backend
+venv/
+venv.bak/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyc
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

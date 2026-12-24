@@ -1,0 +1,276 @@
+
+.featured-menu {
+  padding: 110px 7% 95px;
+  background: #fffcf7;
+}
+
+.menu-heading {
+  max-width: 1320px;
+  margin: 0 auto 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #a87543;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.section-eyebrow span {
+  width: 28px;
+  height: 1px;
+  background: #b88a52;
+}
+
+.menu-heading h2 {
+  margin: 23px 0 14px;
+  color: #35180d;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(43px, 5vw, 65px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+}
+
+.menu-heading h2 em {
+  color: #a87543;
+  font-weight: 400;
+}
+
+.menu-heading-copy > p {
+  max-width: 510px;
+  margin: 0;
+  color: #887566;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.menu-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #b88a52;
+  color: #593523;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: gap 0.25s ease;
+}
+
+.menu-view-all:hover {
+  gap: 18px;
+}
+
+.menu-grid {
+  width: 100%;
+  max-width: 1320px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 27px;
+}
+
+.menu-card {
+  min-width: 0;
+  background: #f8f1e8;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(53, 24, 13, 0.09);
+}
+
+.menu-card-image-wrap {
+  position: relative;
+  height: 285px;
+  overflow: hidden;
+  background: #e8d5c1;
+}
+
+.menu-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.menu-card:hover .menu-card-image {
+  transform: scale(1.06);
+}
+
+.menu-card-tag {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  padding: 8px 11px;
+  background: #fffcf7;
+  color: #593523;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.menu-add-button {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #fffcf7;
+  color: #35180d;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.menu-add-button:hover {
+  background: #35180d;
+  color: #fff1de;
+}
+
+.menu-card-content {
+  padding: 24px 22px 23px;
+}
+
+.menu-card-category {
+  color: #a87543;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.menu-card-title-row {
+  margin-top: 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.menu-card-title-row h3 {
+  margin: 0;
+  color: #35180d;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.menu-price {
+  flex-shrink: 0;
+  padding-top: 3px;
+  color: #593523;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.menu-price small {
+  color: #a58c77;
+  font-size: 8px;
+  font-weight: 600;
+}
+
+.menu-card-content > p {
+  min-height: 44px;
+  margin: 12px 0 19px;
+  color: #897767;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.menu-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #593523;
+  font-size: 10px;
+  font-weight: 700;
+  transition: gap 0.25s ease;
+}
+
+.menu-card-link:hover {
+  gap: 13px;
+}
+
+.menu-bottom-note {
+  max-width: 1320px;
+  margin: 65px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #a38b75;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.menu-bottom-line {
+  width: 65px;
+  height: 1px;
+  background: #e2d3c2;
+}
+
+@media (max-width: 900px) {
+  .featured-menu {
+    padding: 85px 6% 75px;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .menu-card-image-wrap {
+    height: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .featured-menu {
+    padding: 70px 6% 60px;
+  }
+
+  .menu-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 30px;
+    gap: 22px;
+  }
+
+  .menu-heading h2 {
+    font-size: 48px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .menu-card-image-wrap {
+    height: 290px;
+  }
+
+  .menu-bottom-note {
+    gap: 10px;
+    font-size: 7px;
+    letter-spacing: 1.3px;
+  }
+
+  .menu-bottom-line {
+    width: 25px;
+  }
+}

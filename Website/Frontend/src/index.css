@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #0D0907;
+  --color-surface: #140E0B;
+  --color-card: #1D1511;
+  --color-border-hairline: #33251E;
+  --color-cream: #F5EFEA;
+  --color-latte: #B5A496;
+  --color-caramel: #C98A4B;
+  --color-amber-glow: #DDA05E;
+
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+}
+
+/* =========================================
+   BODRON — EDITORIAL DARK-ESPRESSO TOKENS
+========================================= */
+
+:root {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  color: #F5EFEA;
+  background-color: #0D0907;
+
+  --bodron-canvas: #0D0907;
+  --bodron-surface: #140E0B;
+  --bodron-card: #1D1511;
+  --bodron-card-hover: #251B16;
+  --bodron-border: #33251E;
+  --bodron-border-strong: rgba(201, 138, 75, 0.35);
+
+  --bodron-cream: #F5EFEA;
+  --bodron-latte: #B5A496;
+  --bodron-muted: #8C7A6B;
+  --bodron-caramel: #C98A4B;
+  --bodron-amber: #DDA05E;
+
+  /* Compatibility aliases for secondary portal pages */
+  --cafe-bg: #0D0907;
+  --cafe-bg-secondary: #140E0B;
+  --cafe-bg-elevated: #1D1511;
+  --cafe-surface: #1D1511;
+  --cafe-surface-hover: #251B16;
+  --cafe-espresso: #0D0907;
+  --cafe-chocolate: #140E0B;
+  --cafe-brown: #33251E;
+  --cafe-gold: #C98A4B;
+  --cafe-caramel: #DDA05E;
+  --cafe-text: #F5EFEA;
+  --cafe-text-secondary: #B5A496;
+  --cafe-text-muted: #8C7A6B;
+  --cafe-border: #33251E;
+  --cafe-border-strong: rgba(201, 138, 75, 0.38);
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0D0907;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: #F5EFEA;
+  background-color: #0D0907;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(201, 138, 75, 0.12), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 88% 75%, rgba(221, 160, 94, 0.06), transparent 60%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: #0D0907;
+  background: #DDA05E;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessibility focus rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #DDA05E;
+  outline-offset: 3px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0907;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #33251E;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C98A4B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
